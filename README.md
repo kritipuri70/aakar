@@ -1,6 +1,6 @@
 # Aakar (आकार)
 
-Aakar connects Nepal with the Nepali diaspora on one verified platform. Investors back startups, professionals mentor students, and organizations post tech challenges that engineers can answer.
+Aakar connects Nepal with the Nepali diaspora on one verified platform. Investors back startups, professionals mentor students, and organizations post tech challenges that engineers can answer. Built for the Nepal's largest All Female Hackathon, Hacking For Youth Employment in Digital Nepal organized by Shequal foundation and UN Women this project was able to secure 1st runner up position.
 
 ## Features
 
